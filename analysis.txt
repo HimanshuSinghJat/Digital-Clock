@@ -45,3 +45,11 @@ Complete working digital clock
 Source code
 
 Brief user guide/documentation
+
+Timeline & Communication
+
+Project to be completed within 2 weeks
+
+Progress updates every 3 days
+
+Communication via email
