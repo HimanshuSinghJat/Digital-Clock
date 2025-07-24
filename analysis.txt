@@ -23,3 +23,13 @@ Web-based (HTML, CSS, JavaScript)
 Offline functionality
 
 Optional internet time synchronization
+
+Functional Features
+
+Alarm feature (support for multiple alarms)
+
+Simple interface for setting alarms
+
+No stopwatch or countdown required
+
+
