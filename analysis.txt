@@ -1,0 +1,9 @@
+Display Features:
+
+Current time display
+
+Support for both 12-hour and 24-hour formats
+
+Include seconds in the time display
+
+Display date and day of the week
