@@ -16,3 +16,10 @@ Responsive layout (works on desktop, tablet, mobile)
 
 Preferred use of basic fonts and soft color themes
 
+Platform & Technology
+
+Web-based (HTML, CSS, JavaScript)
+
+Offline functionality
+
+Optional internet time synchronization
