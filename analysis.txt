@@ -37,3 +37,11 @@ Security
 No login or password protection required
 
 No data storage or sensitive information involved
+
+Deliverables
+
+Complete working digital clock
+
+Source code
+
+Brief user guide/documentation
